@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <div class="first-container">
+        <div class="header">
+            <div class="head1">
+                <div class="dropdown-menu-icon">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="sidebar" id="sidebar">
+                    <div class="close-btn" id="close-btn">&times;</div>
+                    <ul>
+                        <li style="padding-bottom: 10px;">
+                            <div class="search-container">
+                                <input type="text" class="search-input" placeholder="Search">
+                                <button class="search-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                </button>
+                            </div>
+                        </li>
+                        <li><a href="#">Login / Register</a></li>
+                        <hr>
+                        <li><a href="#">Home</a></li>
+                        <hr>
+                        <li><a href="#">Shop</a></li>
+                        <hr>
+                        <li>   
+                            <div class="collapsible-section">
+                                <div class="collapsible-header">
+                                    <span class="section-title">Page</span>
+                                    <i class="fas fa-chevron-down collapse-icon"></i> <!-- السهم هيكون هنا -->
+                                </div>
+                                <ul class="collapsible-content">
+                                    <li><a href="#">About us</a></li>
+                                    <li><a href="#">Contact</a></li>
+                                    <li><a href="#">Our Team</a></li>
+                                    <li><a href="#">Faqs</a></li>
+                                    <li><a href="#">404</a></li>
+                                    <li><a href="#">Account</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <hr>
+                        <li><a href="#">Blog</a></li>
+                        <hr>
+                        <li><a href="#">Wishlist (0)</a></li>
+                        <hr>
+                        <li><a href="#">Compare (0)</a></li>
+                        <hr>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="overlay"></div>
+                <div class="title">
+                    <p>.</p>
+                </div>
+                <div class="search">
+                    <select id="category-select" class="category-select">
+                        <option value="all">All Categories</option>
+                        <option value="accesories">accesories</option>
+                    </select>
+                    <input id="search-input" class="input-search" type="text" placeholder="Search for products, brands and more">
+                    <button class="btn-search">Search</button>
+                </div>
+                <div class="features">
+                    <div class="account">
+                        <div class="icon">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                        <div class="account-text">
+                            <div class="login">
+                                <a href="#" style="color:#CEE0D7">Login</a>
+                            </div>
+                            <div class="acc">
+                                <a href="#" style="color:black">Account</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="favourite">
+                        <div class="icon">
+                            <a href="#">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="badge">0</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="cart">
+                        <div class="icon">
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span class="badge">0</span>
+                            </a>
+                        </div>
+                        <div class="cart-text">
+                            <p style="color:#CEE0D7">Your Cart</p>
+                            <p style="color: black;">Rs.0.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="head2">
+                <div class="all-categories">
+                    <div class="icon-bar">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                    <div class="categories-text">
+                        <p>Browse All Categories</p>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="#">Home</a>
+                    <a href="#">Products</a>
+                    <a href="#">Brands</a>
+                    <a href="#">Contact</a>
+                    <a href="#">About</a>
+                </div>
+                <div class="sale">
+                    <div class="discount-icon">
+                        <span style="color: #e74c3c;">%</span>
+                    </div>
+                    <span>Sale $20 off Your First Order</span>
+                </div>
+                <div class="head2-mobile-icons">
+                    <a href="#" class="icon-item">
+                        <i class="fa-solid fa-house"></i>
+                    </a>
+                    <a href="#" class="icon-item">
+                        <i class="fa-solid fa-box"></i>
+                    </a>
+                    <a href="#" class="icon-item cart-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="badge">0</span>
+                    </a>
+                    <a href="#" class="icon-item">
+                        <i class="fa-solid fa-search"></i>
+                    </a>
+                    <a href="#" class="icon-item heart-icon">
+                        <i class="fa-regular fa-heart"></i>
+                        <span class="badge">0</span>
+                    </a>
+                </div>
+            </div>
+            <hr>
+        </div>
+        <div class="Second-container">
+            <div class="main-cards">
+                <a href="#">
+                    <div class="left-card" id="left-card">
+                        <div class="background-fade-layer" id="background-fade-layer"></div>
+                        <div class="left-card-text">
+                            <h4 style="color:#FFE603;">NEW ARRIVALS</h4>
+                            <h2><span style="color:#FFE603;">4K </span>LCD<br> Radiant View LCD</span></h2>
+                            <h4>Limited Time: Online Only!</h4>
+                            <button class="btn-shop-now">Shop Now</button>
+                        </div>
+                        <div class="dots-container">
+                            <span class="dot active" data-bg="imgs/hero-Banner.webp"></span>
+                            <span class="dot" data-bg="imgs/hero-Banner-12.png"></span>
+                            <span class="dot" data-bg="imgs/hero-Banner-13.png"></span>
+                            <span class="dot" data-bg="imgs/hero-Banner-mb.png"></span>
+                            <span class="dot" data-bg="imgs/hero-Banner-m-2.png"></span>
+                            <span class="dot" data-bg="imgs/hero-Banner-m-3.png"></span>
+                        </div>
+                    </div>
+                </a>
+                <div class="right-cards">
+                    <div class="right-card1-text">
+                        <h4>Mobile<br> Nexus Mobile Pro 256GB</h4>
+                        <p>Limited Time: Online Only!</p>
+                    </div>
+                    <div class="right-card2-text">
+                        <h4>iPadMini<br> 10 Inch iPad Mini Pro</h4>
+                        <p>Limited Time: Online Only!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="small-categories">
+                <button class="nav-arrow left-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="small-cards-wrapper">
+                    <div class="small-cards">
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat01.png" alt="Laptop" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>MacBook/PCs</h5>
+                                <p>3 + Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat02.png" alt="Earbuds" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>iPad Mini</h5>
+                                <p>+ Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat03.png" alt="Keyboard" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>Laptop</h5>
+                                <p>+ Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat04.png" alt="TV & LCD" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>Earbuds</h5>
+                                <p>+ Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat05.png" alt="RGB Mouse" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>Keyboards</h5>
+                                <p>10 + Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat06.png" alt="Mobile Phones" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>Tv & LCD</h5>
+                                <p>10 + Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat07.png" alt="Handsfree" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>RGB Mouse</h5>
+                                <p>10 + Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat08.png" alt="Joysticks" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>Mobile Phones</h5>
+                                <p>10 + Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat09.png" alt="Headphones" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>handsfree</h5>
+                                <p>10 + Items</p>
+                            </div>
+                        </div>
+                        <div class="small-card">
+                            <div class="small-card-img">
+                                <img src="imgs/categories/cat10.png" alt="Speakers" width="70px" height="70px">
+                            </div>
+                            <div class="small-card-text">
+                                <h5>Joysticks</h5>
+                                <p>10 + Items</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="nav-arrow right-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+    <div class="Products">
+        <div class="Featured-Products">
+            <div class="product-special-offer">
+                <div class="product-special-offer-p1">
+                    <p>Special Offer</p>
+                </div>
+                <div class="product-special-offer-img">
+                    <img src="imgs/gamejoystick.png" alt="Special Offer">
+                </div>
+                <div class="product-special-offer-p2">
+                    <p>Aero Control Pro Joysticks<br>$120.00</p>
+                </div>
+            </div>
+            <div class="featured-products-right">
+                <div class="featured-products-header">
+                    <div class="header-left">
+                        <h5>Featured Products</h5>
+                        <div class="menu-row">
+                            <span class="current">YOU ARE IN: <span id="selected">ALL PRODUCTS</span></span>
+                            <div class="menu-toggle">
+                                <span style="cursor:pointer;">&#x25BC;</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-products-categories">
+                        <a href="#"><span>•</span> All Product</a>
+                        <a href="#"><span>•</span> Laptop</a>
+                        <a href="#"><span>•</span> Keyboard</a>
+                        <a href="#"><span>•</span> Mouse</a>
+                        <a href="#"><span>•</span> Headphone</a>
+                    </div>
+                </div>
+                <div class="featured-products-cards">
+                    <div class="featured-product-card">
+                        <div class="featured-product-img">
+                            <span class="discount-badge">-20%</span>
+                            <div class="product-icons">
+                                <div class="icon-tooltip">
+                                    <i class="fa-regular fa-heart"></i>
+                                    <span class="tooltip-text">Add Wishlist</span>
+                                </div>
+                                <div class="icon-tooltip">
+                                    <i class="fa-regular fa-eye"></i>
+                                    <span class="tooltip-text">Quick View</span>
+                                </div>
+                                <div class="icon-tooltip">
+                                    <i class="fa-solid fa-repeat"></i>
+                                    <span class="tooltip-text">Add Compare</span>
+                                </div>
+                            </div>
+                            <img src="imgs/products/pro03.png">
+                        </div>
+                        <div class="featured-product-text">
+                            <h5>Smart Watch Series 7</h5>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                        </div>
+                        <div class="featured-product-reviews">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>( 1 reviews )</span>
+                        </div>
+                        <div class="featured-product-price">
+                            <div class="price-old">
+                                <p><del>Rs.10,000.00</del></p>
+                            </div>
+                            <div class="price-new">
+                                <p>Rs.8,000.00</p>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="featured-product-card">
+                        <div class="featured-product-img">
+                            <span class="discount-badge">-20%</span>
+                            <div class="product-icons">
+                                <div class="icon-tooltip">
+                                    <i class="fa-regular fa-heart"></i>
+                                    <span class="tooltip-text">Add Wishlist</span>
+                                </div>
+                                <div class="icon-tooltip">
+                                    <i class="fa-regular fa-eye"></i>
+                                    <span class="tooltip-text">Quick View</span>
+                                </div>
+                                <div class="icon-tooltip">
+                                    <i class="fa-solid fa-repeat"></i>
+                                    <span class="tooltip-text">Add Compare</span>
+                                </div>
+                            </div>
+                            <img src="imgs/products/pro06.png" alt="Product 1" width="150px" height="150px">
+                        </div>
+                        <div class="featured-product-text">
+                            <h5>Smart Watch Series 7</h5>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                        </div>
+                        <div class="featured-product-reviews">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>( 1 reviews )</span>
+                        </div>
+                        <div class="featured-product-price">
+                            <div class="price-old">
+                                <p><del>Rs.10,000.00</del></p>
+                            </div>
+                            <div class="price-new">
+                                <p>Rs.8,000.00</p>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="featured-product-card">
+                        <div class="featured-product-img">
+                            <span class="discount-badge">-20%</span>
+                            <div class="product-icons">
+                                <div class="icon-tooltip">
+                                    <i class="fa-regular fa-heart"></i>
+                                    <span class="tooltip-text">Add Wishlist</span>
+                                </div>
+                                <div class="icon-tooltip">
+                                    <i class="fa-regular fa-eye"></i>
+                                    <span class="tooltip-text">Quick View</span>
+                                </div>
+                                <div class="icon-tooltip">
+                                    <i class="fa-solid fa-repeat"></i>
+                                    <span class="tooltip-text">Add Compare</span>
+                                </div>
+                            </div>
+                            <img src="imgs/products/pro10.png" alt="Product 1" width="150px" height="150px">
+                        </div>
+                        <div class="featured-product-text">
+                            <h5>Smart Watch Series 7</h5>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                        </div>
+                        <div class="featured-product-reviews">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>( 1 reviews )</span>
+                        </div>
+                        <div class="featured-product-price">
+                            <div class="price-old">
+                                <p><del>Rs.10,000.00</del></p>
+                            </div>
+                            <div class="price-new">
+                                <p>Rs.8,000.00</p>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="Popular-Products">
+            <div class="popular-products-header">
+                <h5>Popular Products</h5>
+                <div class="menu-row">
+                    <span class="current">YOU ARE IN: <span id="selected-popular">ALL PRODUCTS</span></span>
+                    <div class="menu-toggle">
+                        <span style="cursor:pointer;">&#x25BC;</span>
+                    </div>
+                </div>
+                <div class="popular-products-categories">
+                    <a href="#"><span>•</span> All Product</a>
+                    <a href="#"><span>•</span> Laptop</a>
+                    <a href="#"><span>•</span> Keyboard</a>
+                    <a href="#"><span>•</span> Mouse</a>
+                    <a href="#"><span>•</span> Headphone</a>
+                </div>
+            </div>
+            <div class="popular-products-cards">
+                <div class="popular-product-card">
+                    <div class="popular-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro03.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="popular-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="popular-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="popular-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="popular-product-card">
+                    <div class="popular-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro01.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="popular-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="popular-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="popular-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="popular-product-card">
+                    <div class="popular-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro09.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="popular-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="popular-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="popular-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="popular-product-card">
+                    <div class="popular-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro07.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="popular-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="popular-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="popular-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="popular-product-card">
+                    <div class="popular-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro08.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="popular-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="popular-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="popular-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="sale-banner">
+        <div class="sale-banner-text">
+            <p>Big Savings Await!<br><span>Shop Now</span> for Unbeatable Deals!</span></p>
+        </div>
+        <div class="sale-banner-imgs-img1">
+            <img src="imgs/sale-banner-1.png">
+        </div>
+        <div class="sale-banner-imgs-img2">
+            <img src="imgs/sale-banner-2.png">
+        </div>
+        </div>
+    </div>
+    <div class="Recommended-Products">
+        <div class="recommended-products-header">
+            <h5>Recommended Products</h5>
+            <div class="recommended-show-all">
+                <a href="#"><p>See All Post</p></a>
+                <div class="recommended-icon">
+                    <a href="#">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="recommended-products-cards">
+                <div class="recommended-product-card">
+                    <div class="recommended-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro10.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="recommended-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="recommended-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="recommended-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="recommended-product-card">
+                    <div class="recommended-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro01.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="recommended-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="recommended-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="recommended-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="recommended-product-card">
+                    <div class="recommended-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro09.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="recommended-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="recommended-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="recommended-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="recommended-product-card">
+                    <div class="recommended-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro07.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="recommended-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="recommended-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="recommended-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="recommended-product-card">
+                    <div class="recommended-product-img">
+                        <span class="discount-badge">-20%</span>
+                        <div class="product-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-heart"></i>
+                                <span class="tooltip-text">Add Wishlist</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-regular fa-eye"></i>
+                                <span class="tooltip-text">Quick View</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-solid fa-repeat"></i>
+                                <span class="tooltip-text">Add Compare</span>
+                            </div>
+                        </div>
+                        <img src="imgs/products/pro08.png" alt="Product 1" width="150px" height="150px">
+                    </div>
+                    <div class="recommended-product-text">
+                        <h5>Smart Watch Series 7</h5>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+                    </div>
+                    <div class="recommended-product-reviews">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>( 1 reviews )</span>
+                    </div>
+                    <div class="recommended-product-price">
+                        <div class="price-old">
+                            <p><del>Rs.10,000.00</del></p>
+                        </div>
+                        <div class="price-new">
+                            <p>Rs.8,000.00</p>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="show-all-recommended-products">
+                <button class="show-all-recommended-btn">Show All</button>
+            </div>
+        </div>
+    </div>
+    <div class="Brands">
+        <div class="imgs-brands">
+            <div class="img-div-brand">
+                <img src="imgs/brands/Brand01.png">
+            </div>
+            <div class="img-div-brand">
+                <img src="imgs/brands/Brand02.png">
+            </div>
+            <div class="img-div-brand">
+                <img src="imgs/brands/Brand03.png">
+            </div>
+            <div class="img-div-brand">
+                <img src="imgs/brands/Brand04.png">
+            </div>
+            <div class="img-div-brand">
+                <img src="imgs/brands/Brand05.png">
+            </div>
+        </div>
+    </div>
+    <div class="Blogs">
+        <div class="blogs-header">
+            <h5>Latest Blogs</h5>
+            <div class="blogs-show-all">
+                <a href="#"><p>See All Post</p></a>
+                <div class="blogs-icon">
+                    <a href="#">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="blogs-cards">
+            <div class="blog-card">
+                <div class="blog-card-img">
+                    <img src="imgs/blogs/blog07.png">
+                </div>
+                <div class="blog-card-calender">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <p>DEC 11, 2024</p>
+                </div>
+                <div class="blog-card-text">
+                    <h3>How to Choose the Best Headphones for Your Needs</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis...</p>
+                </div>
+                <div class="blog-card-readmore">
+                    <a href="#"><p>Read More</p></a>
+                    <div class="blog-card-readmore-arrow">
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-card-img">
+                    <img src="imgs/blogs/blog02.png">
+                </div>
+                <div class="blog-card-calender">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <p>DEC 11, 2024</p>
+                </div>
+                <div class="blog-card-text">
+                    <h3>How to Choose the Best Headphones for Your Needs</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis...</p>
+                </div>
+                <div class="blog-card-readmore">
+                    <a href="#"><p>Read More</p></a>
+                    <div class="blog-card-readmore-arrow">
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-card-img">
+                    <img src="imgs/blogs/blog04.png">
+                </div>
+                <div class="blog-card-calender">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <p>DEC 11, 2024</p>
+                </div>
+                <div class="blog-card-text">
+                    <h3>How to Choose the Best Headphones for Your Needs</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis...</p>
+                </div>
+                <div class="blog-card-readmore">
+                    <a href="#"><p>Read More</p></a>
+                    <div class="blog-card-readmore-arrow">
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-card-img">
+                    <img src="imgs/blogs/blog09.png">
+                </div>
+                <div class="blog-card-calender">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <p>DEC 11, 2024</p>
+                </div>
+                <div class="blog-card-text">
+                    <h3>How to Choose the Best Headphones for Your Needs</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis...</p>
+                </div>
+                <div class="blog-card-readmore">
+                    <a href="#"><p>Read More</p></a>
+                    <div class="blog-card-readmore-arrow">
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="see-all-post">
+                <a href="#">See All Posts</a>
+            </div>
+        </div>
+    </div>
+    <div class="CountDown">
+        <div class="countdown-content">
+            <h2><span>Hurry up!</span> Offer ends in</h2>
+            <button class="shop-btn">Shop Now</button>
+        </div>
+        <div class="timer">
+            <div class="time-box"><span id="days">113</span> Days</div>
+            <div class="time-box"><span id="hours">00</span> Hrs</div>
+            <div class="time-box"><span id="minutes">42</span> Mins</div>
+            <div class="time-box"><span id="seconds">17</span> Secs</div>
+        </div>
+        <div class="countdown-img">
+            <img src="imgs/countdown.png">
+        </div>
+    </div>
+    <div class="Gap">
+        <p>0</p>
+    </div>
+    <div class="Footer">
+        <div class="site-skills">
+            <div class="skills">
+                <div class="skill">
+                    <div class="skill-icon">
+                        <button class="icon-button">
+                            <i class="fa-solid fa-retweet"></i>
+                        </button>
+                    </div>
+                    <div class="skill-info">
+                        <h5>Easy Returns</h5>
+                        <p>From handpicked sellers</p>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-icon">
+                        <button class="icon-button">
+                            <i class="fa-solid fa-truck"></i>
+                        </button>
+                    </div>
+                    <div class="skill-info">
+                        <h5>Fast Delivery</h5>
+                        <p>Delivery in 24 hour max!</p>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-icon">
+                        <button class="icon-button">
+                            <i class="fa-regular fa-credit-card"></i>
+                        </button>
+                    </div>
+                    <div class="skill-info">
+                        <h5>Safe Payment</h5>
+                        <p>100% secure payments</p>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-icon">
+                        <button class="icon-button">
+                            <i class="fa-solid fa-percent"></i>
+                        </button>
+                    </div>
+                    <div class="skill-info">
+                        <h5>Online Discount</h5>
+                        <p>Add multi-buy discount</p>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-icon">
+                        <button class="icon-button">
+                            <i class="fa-solid fa-circle-question"></i>
+                        </button>
+                    </div>
+                    <div class="skill-info">
+                        <h5>Need Help</h5>
+                        <p>Dedicated 24/7 Support</p>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-icon">
+                        <button class="icon-button">
+                            <i class="fa-solid fa-filter"></i>
+                        </button>
+                    </div>
+                    <div class="skill-info">
+                        <h5>Curated Items</h5>
+                        <p>From handpicked sellers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-info">
+            <div class="columns">
+                <div class="col1">
+                    <div class="img">
+                        <img src="imgs/logo_210x210@2x.png">
+                    </div>
+                    <div class="img-info">
+                        <p>Lorem ipsum dolor sit amet consectetur. Eu dolor faucibus sit fames elit ac. Hendrerit ultrices morbi faucibus.</p>
+                    </div>
+                    <div class="follow-links">
+                        <h4>Follow Us!</h4>
+                        <div class="following-icons">
+                            <div class="icon-tooltip">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <span class="tooltip-text">Facebook</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <span class="tooltip-text">X-Twitter</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-brands fa-instagram"></i>
+                                <span class="tooltip-text">instagram</span>
+                            </div>
+                            <div class="icon-tooltip">
+                                <i class="fa-brands fa-tiktok"></i>
+                                <span class="tooltip-text">Tiktok</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col2">
+                    <p>Find It Fast</p>
+                    <div class="quick-links">
+                        <a href="#">Laptop & Computer</a>
+                        <a href="#">Camera & Photo</a>
+                        <a href="#">Smartphone & Tablet</a>
+                        <a href="#">TV & Audio</a>
+                        <a href="#">Home & Electronic</a>
+                        <a href="#">Headphone & Speakers</a>
+                    </div>
+                </div>
+                <div class="col3">
+                    <p>Quick Links</p>
+                    <div class="quick-links">
+                        <a href="#">Home Page</a>
+                        <a href="#">About Us</a>
+                        <a href="#">Shop Now</a>
+                        <a href="#">Signup</a>
+                        <a href="#">Login</a>
+                        <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+                <div class="col4">
+                    <p>Customer Care</p>
+                    <div class="quick-links">
+                        <a href="#">My Account</a>
+                        <a href="#">Track Your Order</a>
+                        <a href="#">Products</a>
+                        <a href="#">Customer Service</a>
+                        <a href="#">Returns/Exchange</a>
+                        <a href="#">FAQs</a>
+                    </div>
+                </div>
+                <div class="col5">
+                    <div class="location">
+                        <div class="icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="location-text">
+                            <p>26 South Street, New York, NY 98, USA</p>
+                        </div>
+                    </div>
+                    <div class="email">
+                        <div class="icon">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div class="email-text">
+                            <p>exampleinfo@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="text">
+                        <h4>Subscribe Our Newsletter</h4>
+                    </div>
+                    <div class="subscribe">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-f">
+            <div class="final-div">
+                <div class="final">
+                    <p>Copyright © <span>Gadgetize - Accessories. </span>All Rights Reserved. Powered by <span>UIPARADOX.</span></p>
+                </div>
+                <div class="imgs-credit">
+                    <div class="img-credit">
+                        <img src="imgs/Credits/amazon-ec9fb491.jpg">
+                    </div>
+                    <div class="img-credit">
+                        <img src="imgs/Credits/apple_pay-1721ebad.jpg">
+                    </div>
+                    <div class="img-credit">
+                        <img src="imgs/Credits/master-54b5a7ce.jpg">
+                    </div>
+                    <div class="img-credit">
+                        <img src="imgs/Credits/paypal-a7c68b85.jpg">
+                    </div>
+                    <div class="img-credit">
+                        <img src="imgs/Credits/visa-65d650f7.jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
